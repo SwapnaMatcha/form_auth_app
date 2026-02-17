@@ -1,16 +1,13 @@
-# form_auth_app
+# Flutter Auth UI
 
-A new Flutter project.
+Stage 2 - Authentication UI
 
-## Getting Started
+Features:
+- Login Screen
+- Register Screen
+- Success Screen
+- Custom Reusable Components
+- Basic Validation
+- Navigation
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Built from scratch as part of learning journey.
